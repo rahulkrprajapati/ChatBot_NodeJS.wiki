@@ -65,4 +65,4 @@ The Admin Page can be accessed by entering the following credentials in the logi
 This is a dynamic page and is generated from the chat history table from the database and can be used to generate novel insights into consumer behavior.
 
 ## License:
-[MIT](https://github.com/null-buster/ChatBot_Java_SpringMVC/blob/master/LICENSE)
+[MIT](https://github.com/null-buster/ChatBot_NodeJS/blob/master/LICENSE)
